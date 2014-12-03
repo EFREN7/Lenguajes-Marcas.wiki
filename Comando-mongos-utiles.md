@@ -9,6 +9,12 @@ $ mongo
 > help           #[help | db.help | db.help()] (entre corchete se encuentran diferentes opciones).
 # mostrar bases de datos
 >show dbs
-#crear base de datos una vez introducimos algún dato
+# crear base de datos una vez introducimos algún dato
 > use MiDB
+# introducir datos en la colección de la base de datos
+> db.amigos.insert({nombre:"Juan", telefono: "123456789"; direccion: "Rue del Percebe, 13"})
+# NOTA: si nos da algún fallo del tipo writeResult({
+          "writeError" : {
+                   "code": 13,
+                   "errmsg" : "not authorized on MiDB
 ```
