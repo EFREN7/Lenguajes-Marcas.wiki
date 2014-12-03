@@ -1,4 +1,5 @@
 ```bash
-$ mongod`
-
+#versión
+$ mongod --version
+# arrancar mongo
 ```
