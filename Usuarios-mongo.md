@@ -1,4 +1,4 @@
-#Crear usuario y contraseña
+# Crear usuario y contraseña
 
 >use admin
 >db.auth("admin", password")
