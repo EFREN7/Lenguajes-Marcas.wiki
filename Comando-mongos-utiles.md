@@ -16,7 +16,7 @@ $ mongo
 # NOTA: si nos da algún fallo del tipo writeResult({
           "writeError" : {
                    "code": 13,
-                   "errmsg" : "not authorized on MiDB
-#borrar datos
+                   "errmsg" : "not authorized on MiDB"
+# borrar datos
 > db.amigos.remove({nombre:"Efren"})
 ```
