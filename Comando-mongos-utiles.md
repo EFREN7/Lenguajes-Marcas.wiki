@@ -19,4 +19,8 @@ $ mongo
                    "errmsg" : "not authorized on MiDB"
 # borrar datos
 > db.amigos.remove({nombre:"Efren"})
+# cambiar datos
+> db.amigos.update({nombre:"Efren"} , {nombre: "Don Jose"})
+# para añadir más datos
+db.amigos.update({nombre: "Don Jose"} , {$set:{apellido:"Perez"}})
 ```
