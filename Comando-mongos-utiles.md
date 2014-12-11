@@ -24,5 +24,5 @@ $ mongo
 # para añadir más datos
 db.amigos.update({nombre: "Don Jose"} , {$set:{apellido:"Perez"}})
 # borrar base de datos
-> db
+> db.dropDatabase()
 ```
