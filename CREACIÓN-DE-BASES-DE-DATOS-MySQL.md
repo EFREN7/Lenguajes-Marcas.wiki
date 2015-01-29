@@ -7,7 +7,7 @@
 - *INSERT INTO foo VALUES(1,'foo');* (Sirve para insertar en la tabla foo valores, el primer valor seria para la columna a y el segundo valor para la columna b).
 
 - *SELECT * FROM foo;* (Sirve para seleccionar los valores que se encuentran dentro de la tabla foo).
-
+```mysql
 - *DROP TABLE IF EXISTS test;( Sirve para destruir la tabla test si ya existe, luego creamos otra tabla llamada test en el lugar de la anterior).
    CREATE TABLE test(  
       id INTEGER,  
@@ -21,3 +21,4 @@
 - *DESCRIBE test;* (Muestra lo que hay en la tabla test).
 - *SHOW TABLE STATUS;* (Muestra los datos de interés de la tabla).
 - *SHOW TABLE STATUS LIKE 'test';* (Muestra los datos de interés de la tabla).
+```
