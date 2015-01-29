@@ -8,17 +8,17 @@
 
 - **SELECT * FROM foo;** (Sirve para seleccionar los valores que se encuentran dentro de la tabla foo).
 ```mysql
-- **DROP TABLE IF EXISTS test;**( Sirve para destruir la tabla test si ya existe, luego creamos otra tabla llamada test en el lugar de la anterior).
-   **CREATE TABLE test( ** 
-    **  id INTEGER,  **
-     ** name VARCHAR(255),  **
-    **  address VARCHAR(255),  **
-    **  city VARCHAR(255),  **
-     ** state CHAR(2),  **
-    **  zip CHAR(10)  **
+- DROP TABLE IF EXISTS test;( Sirve para destruir la tabla test si ya existe, luego creamos otra tabla llamada test en el lugar de la anterior).
+   CREATE TABLE test(  
+      id INTEGER,  
+      name VARCHAR(255),  
+      address VARCHAR(255),  
+      city VARCHAR(255),  
+      state CHAR(2),  
+      zip CHAR(10)  
 );
 
-- **DESCRIBE test;** (Muestra lo que hay en la tabla test).
-- *SHOW TABLE STATUS;** (Muestra los datos de interés de la tabla).
-- **SHOW TABLE STATUS LIKE 'test';** (Muestra los datos de interés de la tabla).
+- DESCRIBE test; (Muestra lo que hay en la tabla test).
+- SHOW TABLE STATUS; (Muestra los datos de interés de la tabla).
+- SHOW TABLE STATUS LIKE 'test'; (Muestra los datos de interés de la tabla).
 ```
