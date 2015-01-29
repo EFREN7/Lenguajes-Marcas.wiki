@@ -17,3 +17,7 @@
       state CHAR(2),
       zip CHAR(10)
 );
+
+- *DESCRIBE test;* (Muestra lo que hay en la tabla test).
+- *SHOW TABLE STATUS;* (Muestra los datos de interés de la tabla).
+- *SHOW TABLE STATUS LIKE 'test';* (Muestra los datos de interés de la tabla).
