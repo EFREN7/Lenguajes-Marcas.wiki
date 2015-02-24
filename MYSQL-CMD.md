@@ -18,7 +18,7 @@ contar el numero de empleados.
 Mostrar los 10 primeros registros de la tabla.  
 **SELECT * FROM** _mitabla_ **LIMIT 10**   
 Ordenar alfabéticamente a un numero de personas dado.  
-**SELECT * FROM** _mitabla_ **ORDER BY first_name LIMIT 10**   
+**SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10**   
 Sirve para ordenar alfabéticamente a un numero de personas dado ascendentemente A-Z.  
 **SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **ASC LIMIT 10**   
 Ordenar alfabéticamente a un numero de personas dado descendetemente Z-A.  
