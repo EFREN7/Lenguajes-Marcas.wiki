@@ -1,27 +1,27 @@
 **COMANDOS**
 - **mysql -u root -p** 
-(sirve para acceder desde un terminal como root a mysql).
+- (sirve para acceder desde un terminal como root a mysql).
 - **SHOW DATABASES** 
-(sirve para mirar las bases de datos que tenemos).
+- (sirve para mirar las bases de datos que tenemos).
 - **USE** _mitabla_ 
-(sirve para utilizar esa base de datos).
+- (sirve para utilizar esa base de datos).
 - **SHOW TABLES** 
-(sirve para mostrar las tablas de la base de datos).
+- (sirve para mostrar las tablas de la base de datos).
 - **SHOW FIELDS FROM** _mitabla_ 
-(sirve para mostrar la tabla).
+- (sirve para mostrar la tabla).
 - **SELECT * FROM employees** 
-(sirve para mostrar los datos de los empleados).
+- (sirve para mostrar los datos de los empleados).
 - **SELECT COUNT(*) FROM employees** 
-(sirve para contar el numero de empleados).
+- (sirve para contar el numero de empleados).
 - **SELECT * FROM employees LIMIT 10** 
-(sirve para mostrar los 10 primeros registros de la tabla).
+- (sirve para mostrar los 10 primeros registros de la tabla).
 - **SELECT * FROM employees ORDER BY first_name LIMIT 10** 
-( sirve para ordenar alfabéticamente a un numero de personas dado).
+- ( sirve para ordenar alfabéticamente a un numero de personas dado).
 - **SELECT * FROM employees ORDER BY first_name ASC LIMIT 10** 
-( sirve para ordenar alfabéticamente a un numero de personas dado ascendentemente A-Z).
+- ( sirve para ordenar alfabéticamente a un numero de personas dado ascendentemente A-Z).
 - **SELECT * FROM employees ORDER BY first_name DESC LIMIT 10** 
-( sirve para ordenar alfabéticamente a un numero de personas dado descendetemente Z-A).
+- ( sirve para ordenar alfabéticamente a un numero de personas dado descendetemente Z-A).
 - **SELECT * FROM employees ORDER BY first_name LIMIT 10 OFSET 5** 
-( sirve para ordenar alfabéticamente a un numero de personas dado empezando despues de la 5a persona).
+- ( sirve para ordenar alfabéticamente a un numero de personas dado empezando despues de la 5a persona).
 - **mysql .u root -p -t <employees.sql** 
-(sirve para importar una base de datos).
+- (sirve para importar una base de datos).
