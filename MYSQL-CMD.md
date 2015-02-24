@@ -24,5 +24,5 @@ Sirve para ordenar alfabéticamente a un numero de personas dado ascendentemente
 Ordenar alfabéticamente a un numero de personas dado descendetemente Z-A.  
 **SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **DESC LIMIT 10**   
 Ordenar alfabéticamente a un numero de personas dado empezando despues de la 5a persona.  
-**SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10 OFSET 5**   
+**SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10 OFFSET 5**   
 
