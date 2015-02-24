@@ -12,4 +12,6 @@
 - **SELECT * FROM employees ORDER BY first_name DESC LIMIT 10** ( sirve para ordenar alfabéticamente a un numero de personas dado descendetemente Z-A).
 - **SELECT * FROM employees ORDER BY first_name LIMIT 10 OFSET 5** ( sirve para ordenar alfabéticamente a un numero de personas dado empezando despues de la 5a persona).
 
-```mysql
+```mysql 
+SELECT * FROM employees ORDER BY first_name DESC LIMIT 10
+```
