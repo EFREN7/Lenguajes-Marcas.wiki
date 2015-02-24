@@ -1,31 +1,47 @@
 **COMANDOS**  
+  
 Importar una base de datos.  
 **mysql -u root -p -t < employees.sql**   
+  
 Acceder desde un terminal como root a mysql.  
 **mysql -u root -p**   
+  
 Mirar las bases de datos que tenemos.  
 **SHOW DATABASES**   
+  
 Utilizar esa base de datos.  
 **USE** _mitabla_   
+  
 Mostrar las tablas de la base de datos.  
 **SHOW TABLES**   
+  
 Mostrar la tabla.  
 **SHOW FIELDS FROM** _mitabla_   
+  
 Mostrar los datos de los empleados.  
 **SELECT * FROM** _mitabla_   
+  
 contar el numero de empleados.  
 **SELECT COUNT(*) FROM** _mitabla_  
+  
 Mostrar los 10 primeros registros de la tabla.  
 **SELECT * FROM** _mitabla_ **LIMIT 10**   
+  
 Ordenar alfabéticamente a un numero de personas dado.  
-**SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10**   
+**SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10**  
+   
 Sirve para ordenar alfabéticamente a un numero de personas dado ascendentemente A-Z.  
 **SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **ASC LIMIT 10**   
+  
 Ordenar alfabéticamente a un numero de personas dado descendetemente Z-A.  
 **SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **DESC LIMIT 10**   
+  
 Ordenar alfabéticamente a un numero de personas dado empezando despues de la 5a persona.  
-**SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10 OFFSET 5**   
+**SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10 OFFSET 5**  
+    
 Te da el campo con mayor valor de una tabla.  
 **SELECT MAX** (_micampo_) **FROM** _mitabla_  
+  
 Te da el campo con menos valor de una tabla.  
 **SELECT MIN** (_micampo_) **FROM** _mitabla_  
+  
