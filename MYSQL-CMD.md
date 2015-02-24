@@ -1,4 +1,6 @@
 **COMANDOS**  
+Importar una base de datos.  
+**mysql -u root -p -t < employees.sql**   
 Acceder desde un terminal como root a mysql.  
 **mysql -u root -p**   
 Mirar las bases de datos que tenemos.  
@@ -18,10 +20,9 @@ Mostrar los 10 primeros registros de la tabla.
 Ordenar alfabéticamente a un numero de personas dado.  
 **SELECT * FROM** _mitabla_ **ORDER BY first_name LIMIT 10**   
 Sirve para ordenar alfabéticamente a un numero de personas dado ascendentemente A-Z.  
-**SELECT * FROM employees ORDER BY first_name ASC LIMIT 10**   
+**SELECT * FROM** _mitabla_ ORDER BY first_name ASC LIMIT 10**   
 Ordenar alfabéticamente a un numero de personas dado descendetemente Z-A.  
 **SELECT * FROM** _mitabla_ **ORDER BY first_name DESC LIMIT 10**   
 Ordenar alfabéticamente a un numero de personas dado empezando despues de la 5a persona.  
 **SELECT * FROM** _mitabla_ **ORDER BY first_name LIMIT 10 OFSET 5**   
-Importar una base de datos.  
-**mysql .u root -p -t <employees.sql**   
+
