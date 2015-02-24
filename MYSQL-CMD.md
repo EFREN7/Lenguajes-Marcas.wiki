@@ -25,7 +25,7 @@ Ordenar alfabéticamente a un numero de personas dado descendetemente Z-A.
 **SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **DESC LIMIT 10**   
 Ordenar alfabéticamente a un numero de personas dado empezando despues de la 5a persona.  
 **SELECT * FROM** _mitabla_ **ORDER BY** _micampo_ **LIMIT 10 OFFSET 5**   
-Te da el campo con mayor valor de una tabla.
-** SELECT MAX** (_micampo_) **FROM** _mitabla_
-Te da el campo con menos valor de una tabla.
-** SELECT MIN** (_micampo_) **FROM** _mitabla_
+Te da el campo con mayor valor de una tabla.  
+** SELECT MAX** (_micampo_) **FROM** _mitabla_  
+Te da el campo con menos valor de una tabla.  
+** SELECT MIN** (_micampo_) **FROM** _mitabla_  
