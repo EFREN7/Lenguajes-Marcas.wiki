@@ -1,7 +1,7 @@
 **COMANDOS**
 - **mysql -u root -p** (sirve para acceder desde un terminal como root a mysql).
 - **SHOW DATABASES** (sirve para mirar las bases de datos que tenemos).
-- **USE (NOMBRE DE LA TABLA)** (sirve para utilizar esa base de datos).
+- **USE (_NOMBRE DE LA TABLA_)** (sirve para utilizar esa base de datos).
 - **SHOW TABLES** (sirve para mostrar las tablas de la base de datos).
 - **SHOW FIELDS FROM (_MI TABLA_)** (sirve para mostrar la tabla).
 - **SELECT * FROM employees** (sirve para mostrar los datos de los empleados).
