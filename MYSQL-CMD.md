@@ -45,5 +45,5 @@ Te da el campo con mayor valor de una tabla.
 Te da el campo con menos valor de una tabla.  
 **SELECT MIN** (_micampo_) **FROM** _mitabla_  
   
-Saca todos los valores distintos.  
+Saca todos los valores distintos del campo de una tabla. 
 **SELECT DISTINCT** (_micampo_) **FROM** _mitabla_
