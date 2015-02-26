@@ -73,8 +73,8 @@ Tiene que cumplir una de las condiciones.
 Menor que el otro valor.  
 **<**  
 
-Mayor que el otro valor.  
->
+Mayor que el otro valor.    
+**>**  
 
 Menos o igual que el otro valor.    
 **<=**  
