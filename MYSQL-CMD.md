@@ -100,5 +100,5 @@ Introducir un dato en la base de datos (hay que introducirlos en el mismo orden 
 Cambiar datos en la tabla.  
 **UPTADE** _mitabla_ **SET** _micampo_='2015-02-26', _micampo_'1993-11-20' **WHERE** _micampo_='Nombre' 
 
-Eliminar datos de la tabla
+Eliminar datos de la tabla  
 **DELETE FROM** _mitabla_ **WHERE** _micampo_='DATO'   
