@@ -48,3 +48,11 @@ Te da el campo con menos valor de una tabla.
 Saca todos los valores distintos del campo de una tabla.   
 **SELECT DISTINCT** (_micampo_) **FROM** _mitabla_
 
+Muestra los 10 primeros valores de todos los campos de la tabla.  
+**SELECT * FROM** _mitabla_ **LIMIT 10**  
+
+Muestra los 10 primeros valores de los campos especificados de una tabla.  
+**SELECT** _micampo_ **FROM** _mitabla_ LIMIT 10  
+  
+Es la suma de campos numericos especificados.  
+**SELECT SUM** (_micampo_) **FROM** _mitabla_  
