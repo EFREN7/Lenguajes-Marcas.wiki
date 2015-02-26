@@ -62,3 +62,34 @@ SELECT * FROM _mitabla_ WHERE _micampo_ ='Nombre'
 
 Consultas complejas con la clausula where, muesta los 10 primeros valores que cumplas las condiciones que hemos introducido.(Siempre que se introduzca el valor OR ponerlo entre parentesis).  
 **SELECT** _micampo_, _micampo_ **FROM** _mitabla_ **WHERE** _micampo_='REQUSITO' **OR** _micampo_='REQUISITO_ **LIMIT 10**  
+
+**OPERADORES PARA CONSULTAS**  
+Tiene que cumplir ambas condiciones.  
+**AND**  
+
+Tiene que cumplir una de las condiciones.  
+**OR**  
+
+Menor que el otro valor.  
+**<**  
+
+Mayor que el otro valor.  
+>
+
+Menos o igual que el otro valor.    
+**<=**  
+
+Mayor o igual que el otro valor.  
+**>=**  
+
+Distinto  
+**<>**  
+
+No igual  
+**i=**  
+
+Valor nulo  
+**IS NULL**  
+
+Valor no nulo  
+**IS NOT NULL**  
