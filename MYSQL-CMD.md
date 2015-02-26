@@ -56,3 +56,9 @@ Muestra los 10 primeros valores de los campos especificados de una tabla.
   
 Es la suma de campos numericos especificados.  
 **SELECT SUM** (_micampo_) **FROM** _mitabla_  
+
+Muestra los resultados de una tabla y campo que cumplan determinado requisito.  
+SELECT * FROM _mitabla_ WHERE _micampo_ ='Nombre'  
+
+Consultas complejas con la clausula where, muesta los 10 primeros valores que cumplas las condiciones que hemos introducido.(Siempre que se introduzca el valor OR ponerlo entre parentesis).  
+**SELECT** _micampo_, _micampo_ **FROM** _mitabla_ **WHERE** _micampo_='REQUSITO' **OR** _micampo_='REQUISITO_ **LIMIT 10**  
