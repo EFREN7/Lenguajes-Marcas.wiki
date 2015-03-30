@@ -12,7 +12,7 @@ p{
 margin: 0;
 padding: 0;
 }
-´´´
+```
 
 Selector ID
 ```css
@@ -20,7 +20,7 @@ p#intro{
 margin: 0;
 padding: 0;
 }
-´´´
+```
 
 Selector de grupo
 ```css
