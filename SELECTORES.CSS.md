@@ -98,3 +98,9 @@ p:first-line{
 background:red;
 }
 ```
+
+Selector before
+a:before{
+content: "Tu Perfil"
+}
+```
