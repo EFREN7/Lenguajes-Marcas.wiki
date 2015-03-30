@@ -4,3 +4,18 @@ Selector universal
 margin: 0;
 padding: 0;
 }
+```
+
+Selector de tipo, etiqueta, tag
+```css
+p{
+margin: 0;
+padding: 0;
+´´´
+
+Selector ID
+```css
+p#intro{
+margin: 0;
+padding: 0;
+´´´
