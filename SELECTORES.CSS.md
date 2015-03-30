@@ -54,3 +54,11 @@ margin: 0;
 padding: 0;
 }
 ```
+
+Selector adyacente
+```css
+p+p{
+margin: 0;
+padding: 0;
+}
+```
