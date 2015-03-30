@@ -11,6 +11,7 @@ Selector de tipo, etiqueta, tag
 p{
 margin: 0;
 padding: 0;
+}
 ´´´
 
 Selector ID
@@ -18,4 +19,5 @@ Selector ID
 p#intro{
 margin: 0;
 padding: 0;
+}
 ´´´
