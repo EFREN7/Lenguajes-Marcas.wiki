@@ -22,6 +22,14 @@ padding: 0;
 }
 ```
 
+Selector de clase
+```css
+.intro{
+margin: 0;
+padding: 0;
+}
+``` 
+
 Selector de grupo
 ```css
 p, div, ul{
