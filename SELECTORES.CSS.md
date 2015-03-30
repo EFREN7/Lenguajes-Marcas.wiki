@@ -21,3 +21,11 @@ margin: 0;
 padding: 0;
 }
 ´´´
+
+Selector de grupo
+```css
+p, div, ul{
+margin: 0;
+padding: 0;
+}
+```
