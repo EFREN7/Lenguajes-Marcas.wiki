@@ -71,9 +71,30 @@ text-decoration:underline;
 }
 ```
 
-Selector active
+Selector visitas
 ```css
 a:visited{
 text-decoration:none;
+}
+```
+
+Selector active
+```css
+a:active{
+color:red;
+}
+```
+
+Selector hover
+```css
+a:hover{
+text-decoration:none;
+}
+```
+
+Selector first-line
+```css
+p:first-line{
+background:red;
 }
 ```
