@@ -37,3 +37,20 @@ margin: 0;
 padding: 0;
 }
 ```
+
+
+Selector descendente
+```css
+div p{
+margin: 0;
+padding: 0;
+}
+```
+
+Selector hijo
+```css
+div>p{
+margin: 0;
+padding: 0;
+}
+```
