@@ -70,3 +70,10 @@ color: blue;
 text-decoration:underline;
 }
 ```
+
+Selector active
+```css
+a:visited{
+text-decoration:none;
+}
+```
