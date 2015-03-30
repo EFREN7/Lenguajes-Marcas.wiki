@@ -100,6 +100,7 @@ background:red;
 ```
 
 Selector before
+```css
 a:before{
 content: "Tu Perfil"
 }
