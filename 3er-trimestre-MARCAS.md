@@ -24,3 +24,12 @@
 **@import url(" ") en una hoja de estilo.**  
  Es una llamada a estilos, sirve para importar los estilos.  
  No debe usarse ya que si se usa en conjunto con otras reglas no se importara la hoja de estilos.
+
+--------------------------------------------------------------  
+  
+**Display**  
+**Elementos tipo inline:**
+a, abbr, acronym, b, basefont, bdo, big, br, cite, code, dfn, em, font, i, img, input, kbd, label, q, s, samp, select, small, span, strike, strong, sub, sup, textarea, tt, u, var.  
+  
+**Elementos tipo block:**
+address, blockquote, center, dir, div, dl, fieldset, form, h1, h2, h3, h4, h5, h6, hr, isindex, menu, noframes,  noscript, ol, p, pre, table, ul.  
