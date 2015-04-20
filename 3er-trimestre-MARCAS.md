@@ -22,3 +22,5 @@
 **2¿Qué és y para qué sirve?**
   
  @import url(" ") en una hoja de estilo.
+ Es una llamada a estilos, sirve para importar los estilos.  
+ No debe usarse ya que si se usa en conjunto con otras reglas no se importara la hoja de estilos.
