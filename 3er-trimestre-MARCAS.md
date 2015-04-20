@@ -1,8 +1,20 @@
 **1 Ventajas y descentajas**
   ```
- -css incrustado en linea.
- -css en la cabecera.
- -css es el fichero externo.
+ **css incrustado en linea.**
+ **Ventajas:**
+   Trabajamos todo el rato dentro de la misma pagina definiendo lo que queremos hacer en cada linea.
+ **Desventajas:**
+   Aumenta el tamaño del documento HTML.
+ **css en la cabecera.**
+ **Ventajas:**
+   Es más manejable ya que lo tienes dentro del código que estas trabajando.
+ **Desventajas**
+   Aumenta el tamaño del documento HTML.
+ **css es el fichero externo.**
+ **Ventajas**
+   Aumenta la organización de nuestro código.
+ **Desventajas**
+   Hay que cambiar de documento para hacer cambios.
   ```
   
 **2¿Qué és y para qué sirve?**
