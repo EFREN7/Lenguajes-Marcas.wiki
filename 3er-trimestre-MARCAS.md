@@ -1,5 +1,5 @@
 **1 Ventajas y descentajas**
-  ```
+   
  **css incrustado en linea.**
  **Ventajas:**
    Trabajamos todo el rato dentro de la misma pagina definiendo lo que queremos hacer en cada linea.
@@ -15,7 +15,7 @@
    Aumenta la organización de nuestro código.
  **Desventajas**
    Hay que cambiar de documento para hacer cambios.
-  ```
+  
   
 **2¿Qué és y para qué sirve?**
   
