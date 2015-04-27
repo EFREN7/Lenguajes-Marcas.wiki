@@ -1,4 +1,4 @@
-'''
+```
 <?php 
 
 //1- mysql -u root-p
@@ -25,4 +25,4 @@ mysql_close($enlace);
 
 //exit
  ?>
-'''
+```
